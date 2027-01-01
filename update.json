@@ -1,7 +1,8 @@
 {
   "app_name": "Start Cheat Engine For Android - By ONE MODZ",
   "package_name": "com.onemodz.ceserver",
-  "version_name": "2.4-android16",
-  "version_code": 1,
-  "download_url": "https://github.com/onemodzyt/Start-Cheat-Engine-For-Android"
+  "version_name": "2.5-android16",
+  "version_code": 22,
+  "download_url": "https://github.com/onemodzyt/Start-Cheat-Engine-For-Android",
+  "check_interval_seconds": 5
 }
