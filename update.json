@@ -4,5 +4,5 @@
   "version_name": "3.0-android17",
   "version_code": 27,
   "download_url": "https://github.com/onemodzyt/Start-Cheat-Engine-For-Android",
-  "check_interval_seconds": 5
+  "check_interval_seconds": 1000
 }
